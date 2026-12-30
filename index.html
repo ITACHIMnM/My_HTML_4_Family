@@ -1,420 +1,240 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>东京5天亲子行程 · 7月8日-12日</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>哈尔滨跨年路书 2026.12.31–2027.1.2</title>
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: "Hiragino Sans GB", "Microsoft YaHei", "PingFang SC", sans-serif; background: #f5f7fa; color: #333; font-size: 14px; line-height: 1.6; }
-  .container { max-width: 860px; margin: 0 auto; padding: 24px 16px; }
-
-  .header { text-align: center; margin-bottom: 32px; }
-  .header h1 { font-size: 22px; color: #1a3a5c; margin-bottom: 6px; }
-  .header p { font-size: 13px; color: #777; }
-
-  .day-block { background: #fff; border-radius: 12px; margin-bottom: 20px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-  .day-title { padding: 12px 20px; color: #fff; font-size: 15px; font-weight: bold; display: flex; align-items: center; gap: 8px; }
-  .day-block:nth-child(2) .day-title { background: #4a90d9; }
-  .day-block:nth-child(3) .day-title { background: #e67e22; }
-  .day-block:nth-child(4) .day-title { background: #27ae60; }
-  .day-block:nth-child(5) .day-title { background: #8e44ad; }
-  .day-block:nth-child(6) .day-title { background: #c0392b; }
-  .day-block:nth-child(7) .day-title { background: #2c3e50; }
-
-  .day-subtitle { font-size: 12px; font-weight: normal; opacity: 0.85; margin-left: auto; }
-
-  table { width: 100%; border-collapse: collapse; }
-  td { padding: 10px 16px; border-bottom: 1px solid #eee; vertical-align: top; }
-  tr:last-child td { border-bottom: none; }
-  .time-col { width: 54px; font-weight: bold; color: #4a90d9; font-size: 13px; white-space: nowrap; vertical-align: middle; }
-  .content-col { color: #333; }
-  .detail-col { color: #888; font-size: 12px; padding-top: 8px; }
-  .food-row { background: #fff9ee; }
-  .food-row td { color: #a05c00; }
-  .shopping-row { background: #f0f7ff; }
-  .shopping-row td { color: #1a5ca0; }
-
-  .section-label { display: inline-block; background: #e8f4fd; color: #1a5ca0; font-size: 11px; padding: 1px 7px; border-radius: 10px; margin-right: 4px; font-weight: normal; }
-  .food-label { background: #fef3e2; color: #a05c00; }
-  .shopping-label { background: #e8f4fd; color: #1a5ca0; }
-  .emoji { margin-right: 3px; }
-
-  .summary { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-  .summary h2 { font-size: 16px; color: #1a3a5c; margin-bottom: 12px; border-left: 4px solid #4a90d9; padding-left: 10px; }
-  .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .summary-section h3 { font-size: 13px; color: #555; margin-bottom: 6px; }
-  .summary-section ul { list-style: none; padding: 0; }
-  .summary-section li { font-size: 12px; color: #666; padding: 2px 0; padding-left: 10px; position: relative; }
-  .summary-section li::before { content: "·"; position: absolute; left: 0; color: #4a90d9; }
-
-  .tips { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-  .tips h2 { font-size: 16px; color: #1a3a5c; margin-bottom: 12px; border-left: 4px solid #27ae60; padding-left: 10px; }
-  .tips ul { list-style: none; padding: 0; }
-  .tips li { font-size: 13px; color: #555; padding: 4px 0; padding-left: 16px; position: relative; }
-  .tips li::before { content: "⚠️"; position: absolute; left: 0; }
-
-  .food-page { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-  .food-page h2 { font-size: 16px; color: #1a3a5c; margin-bottom: 14px; border-left: 4px solid #e67e22; padding-left: 10px; }
-  .food-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  .food-table th { background: #f0f4f8; color: #555; padding: 8px 12px; text-align: left; border-bottom: 2px solid #dde; }
-  .food-table td { padding: 8px 12px; border-bottom: 1px solid #eee; color: #444; }
-  .food-table tr:last-child td { border-bottom: none; }
-  .meal-tag { display: inline-block; background: #fef3e2; color: #a05c00; font-size: 11px; padding: 1px 6px; border-radius: 8px; margin-right: 4px; }
-
-  @media (max-width: 600px) {
-    .summary-grid { grid-template-columns: 1fr; }
-    .time-col { width: 42px; font-size: 12px; }
-    td { padding: 8px 10px; }
-  }
+  :root{--ink:#1c1c1c;--sub:#6d6d6d;--line:#e6e1d8;--bg:#f6f4f0;--card:#fff;
+        --red:#c0392b;--blue:#2f6fb5;--green:#3d8f5a;--amber:#b8860b;--warn:#fff8ec}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:15px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+  .page{max-width:680px;margin:0 auto;background:var(--card);min-height:100vh}
+  header{padding:22px 20px 14px;border-bottom:3px solid var(--ink)}
+  h1{font-size:22px;margin:0 0 6px;letter-spacing:.5px}
+  .meta{font-size:13px;color:var(--sub)}
+  .meta b{color:var(--ink)}
+  section{padding:0 20px}
+  h2{font-size:17px;margin:26px 0 10px;padding:8px 12px;background:var(--ink);color:#fff;border-radius:4px}
+  h2 span{font-weight:400;font-size:13px;opacity:.75;margin-left:8px}
+  h3{font-size:14px;margin:18px 0 8px;color:var(--sub);font-weight:600;letter-spacing:1px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0}
+  th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{background:#faf8f5;font-weight:600;color:var(--sub);font-size:12.5px;white-space:nowrap}
+  td.t{white-space:nowrap;color:var(--sub);width:1%}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{display:flex;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .tl li:last-child{border-bottom:none}
+  .tl .tm{flex:0 0 82px;font-weight:700;font-size:13.5px;color:var(--blue);font-variant-numeric:tabular-nums}
+  .tl .bd{flex:1;min-width:0}
+  .tl .bd b{display:block;margin-bottom:2px}
+  .tl .bd small{color:var(--sub);font-size:12.5px;line-height:1.55;display:block}
+  .snack{display:inline-block;background:#fdf3e3;color:#8a6100;border-radius:3px;
+         padding:0 5px;font-size:12px;margin:1px 3px 1px 0;white-space:nowrap}
+  .card{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:4px;
+        padding:10px 12px;margin:10px 0;background:#fcfbf9}
+  .card.red{border-left-color:var(--red)}.card.green{border-left-color:var(--green)}
+  .card.amber{border-left-color:var(--amber);background:var(--warn)}
+  .card h4{margin:0 0 5px;font-size:14px}
+  .card p{margin:3px 0;font-size:13px;color:#444}
+  .card .k{color:var(--sub);display:inline-block;min-width:3.2em}
+  .warn{background:var(--warn);border:1px solid #f0dfbd;border-radius:4px;padding:10px 12px;
+        margin:10px 0;font-size:13px;line-height:1.65}
+  .warn b{color:var(--red)}
+  .tag{display:inline-block;padding:1px 7px;border-radius:3px;font-size:11.5px;
+       background:#eef3f8;color:var(--blue);margin-left:5px;vertical-align:1px}
+  .tag.ok{background:#eaf4ee;color:var(--green)}.tag.no{background:#fbeceb;color:var(--red)}
+  .tag.wait{background:#fdf3e3;color:var(--amber)}
+  ul.chk{list-style:none;padding:0;margin:8px 0}
+  ul.chk li{padding:4px 0 4px 22px;position:relative;font-size:13.5px}
+  ul.chk li:before{content:"□";position:absolute;left:0;color:var(--sub)}
+  .opt{border:1px solid var(--line);border-radius:4px;padding:9px 12px;margin:8px 0;font-size:13px}
+  .opt b{color:var(--blue)}
+  .opt.rec{border-color:var(--green);background:#f5faf7}
+  .foot{padding:20px;margin-top:20px;border-top:1px solid var(--line);
+        font-size:12px;color:var(--sub);line-height:1.7}
+  @media print{body{background:#fff}.page{max-width:none}h2{-webkit-print-color-adjust:exact}}
 </style>
 </head>
 <body>
-<div class="container">
+<div class="page">
 
-<!-- 封面头 -->
-<div class="header">
-  <h1>🗾 东京5天亲子行程</h1>
-  <p>7月8日 - 7月12日 &nbsp;|&nbsp; 一家三口（7岁女儿同行）&nbsp;|&nbsp; 凯悦东京湾 &nbsp;|&nbsp; 全日空</p>
+<header>
+  <h1>哈尔滨跨年路书</h1>
+  <div class="meta">2026.12.31 – 2027.1.2 &nbsp;·&nbsp; 2 大 1 小（7 岁）<br>
+  住宿：<b>哈尔滨中央大街璞砚酒店</b>　道里区中央大街 232-1 号</div>
+</header>
+
+<section>
+
+<h2>行程概览</h2>
+<table>
+  <tr><th>日期</th><th>安排</th><th>气温 / 体感</th></tr>
+  <tr><td class="t">12/31 四</td><td>北京 → 哈尔滨西 → 酒店 → <b>阿克汉格跨年饭</b></td><td>-13 ~ -24°C<br>体感 -19 ~ -28°C</td></tr>
+  <tr><td class="t">1/1 五</td><td>道里菜市场 → 索菲亚教堂 → 中央大街逛吃 → <b>冰雪大世界</b></td><td>-18 ~ -27°C<br>体感 -24 ~ -30°C</td></tr>
+  <tr><td class="t">1/2 六</td><td>白天待定 → 19:00 取行李 → <b>Z16 21:12 哈尔滨站</b></td><td>-19 ~ -28°C<br>体感 -25 ~ -32°C</td></tr>
+</table>
+<div class="warn"><b>全程最冷是 1/2</b>，体感可达 -32°C。户外单次不超过 30-40 分钟，随身带保温杯（园区"温暖屋"多但都没热水）。<br>
+<b>俄餐只在 12/31 吃一顿</b>（阿克汉格），1/1 中午改吃东北菜 + 沿途小吃，避免连着两顿俄餐。</div>
+
+<h2>Day 1 · 12/31 周四<span>跨年夜</span></h2>
+
+<ul class="tl">
+  <li><span class="tm">14:50</span><div class="bd"><b>北京朝阳站 发</b><small>G123 高铁，经沈阳北、长春西</small></div></li>
+  <li><span class="tm">19:25<br>19:29</span><div class="bd"><b>抵达哈尔滨西站</b><small>到达时刻以票面为准。停稳后即开始出站</small></div></li>
+  <li><span class="tm">+10 min</span><div class="bd"><b>出站、取行李</b></div></li>
+  <li><span class="tm">+35 min</span><div class="bd"><b>进城</b><small>打车（跨年夜晚高峰）；或地铁 3 号线换 2 号线约 45 分钟</small></div></li>
+  <li><span class="tm">20:10<br>-20:20</span><div class="bd"><b>到酒店办入住、放行李</b><small>中央大街 232-1 号，松花江畔 / 防洪纪念塔旁</small></div></li>
+  <li><span class="tm">+15 min</span><div class="bd"><b>去餐厅</b><small>酒店 → 友谊宫站（约 500 m）→ 地铁 2 号线 → 中央大街站 <b>1 号口</b> → 步行 50 m</small></div></li>
+  <li><span class="tm">20:35<br>-20:45</span><div class="bd"><b>阿克汉格落座</b><small>晚市至 22:00，约 <b>75 分钟</b>用餐窗口 —— 到店直接点，别在菜单上磨蹭</small></div></li>
+</ul>
+
+<div class="card">
+  <h4>阿克汉格俄式西餐厅（中央大街店）<span class="tag ok">已订</span></h4>
+  <p><span class="k">地址</span>道里区端街副 45 号（中央大街地铁站 1 号口步行 50 米）</p>
+  <p><span class="k">电话</span>18545596688 / 13069891034</p>
+  <p><span class="k">营业</span>10:00-22:00，晚市 16:30 起</p>
+  <p><span class="k">必点</span>俄式罐牛、莫斯科红汤、火焰牛排、俄式土豆泥沙拉</p>
 </div>
 
-<!-- ==================== DAY 0 ==================== -->
-<div class="day-block">
-  <div class="day-title">
-    📅 Day 0 &nbsp; 7月8日（周三）— 抵达日 · 台场半日游
-    <span class="day-subtitle">从凯悦东京湾出发 · 返回凯悦东京湾</span>
-  </div>
-  <table>
-    <tr>
-      <td class="time-col">上午</td>
-      <td class="content-col">✈️ <strong>全日空落地东京</strong></td>
-      <td class="detail-col">成田 / 羽田</td>
-    </tr>
-    <tr>
-      <td class="time-col">中午</td>
-      <td class="content-col">🏨 前往 <strong>凯悦东京湾</strong> 办理入住</td>
-      <td class="detail-col">🚌 酒店接驳巴士约50min（需预约）</td>
-    </tr>
-    <tr>
-      <td class="time-col">14:30</td>
-      <td class="content-col">🚕 出发前往 <strong>台场</strong></td>
-      <td class="detail-col">约35-50min车程</td>
-    </tr>
-    <tr>
-      <td class="time-col">15:30</td>
-      <td class="content-col">🌊 <strong>台场海滨公园</strong></td>
-      <td class="detail-col">🗽 自由女神像 + 彩虹桥绝佳机位</td>
-    </tr>
-    <tr>
-      <td class="time-col">16:10</td>
-      <td class="content-col">🎪 <strong>LEGOLAND Discovery Center</strong></td>
-      <td class="detail-col">海滨公园步行约10-15min，室内乐高乐园，女儿超爱</td>
-    </tr>
-    <tr>
-      <td class="time-col">17:40</td>
-      <td class="content-col">🏬 <strong>DiverCity 商场区域</strong></td>
-      <td class="detail-col">LEGOLAND 步行约8-12min，摩天轮外观打卡</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">18:20</td>
-      <td class="content-col">🍣 <strong>晚餐：回转寿司</strong></td>
-      <td class="detail-col">台场商场内或「海王」临海门店，传送带自选</td>
-    </tr>
-    <tr>
-      <td class="time-col">19:30</td>
-      <td class="content-col">🌃 台场海滨公园夜景散步</td>
-      <td class="detail-col">🌉 彩虹桥夜灯，超出片</td>
-    </tr>
-    <tr>
-      <td class="time-col">20:15</td>
-      <td class="content-col">🏨 返回 <strong>凯悦东京湾</strong></td>
-      <td class="detail-col">🚕 出租车约35-50min</td>
-    </tr>
-  </table>
+<div class="warn"><b>出发前一天电话复核留位</b>，说明"G123 19:29 到哈尔滨西、20:35 前后到店、请保留席位"。<br>
+<b>现场演奏赶不上</b>——每晚 18:00-20:30 小提琴+萨克斯，你们到时已结束。<br>
+跨年夜中央大街人山人海且是步行街、车进不去，<b>走地铁别打车</b>。<br>
+<b>顺手小吃</b>：若到得早，中央大街 222 号百盛 F1 有烤冷面（09:30-21:00），就在酒店往南几分钟。</div>
+
+<h2>Day 2 · 1/1 周五<span>元旦</span></h2>
+
+<ul class="tl">
+  <li><span class="tm">07:30</span><div class="bd"><b>起床</b></div></li>
+  <li><span class="tm">08:00</span><div class="bd"><b>打车赴道里菜市场</b><small>8:00 开门，<b>纯室内、很暖</b>，就在索菲亚教堂对面</small></div></li>
+  <li><span class="tm">08:15<br>-09:30</span><div class="bd"><b>早餐 · 小吃第一站</b>
+    <small>人均 30-40 元吃到撑</small>
+    <span class="snack">现酿格瓦斯</span><span class="snack">羊杂汤</span><span class="snack">油炸糕</span>
+    <span class="snack">玉米豆浆</span><span class="snack">粘豆包</span><span class="snack">冻梨汁</span>
+    <span class="snack">冰糖葫芦</span><span class="snack">南瓜饼</span>
+    <small><b>南瓜饼要排队</b>；⚠️ 干炸里脊已搬到中央大街夜市，别排错；糖葫芦山楂 5 元</small></div></li>
+  <li><span class="tm">09:30</span><div class="bd"><b>步行至对面的索菲亚教堂</b></div></li>
+  <li><span class="tm">09:45<br>-11:30</span><div class="bd"><b>索菲亚教堂 → 沿中央大街往南逛吃</b>
+    <small>广场免费，教堂内部约 15 元；上午人流少、光线好。门牌号自南向北递增，<b>越走离酒店越远</b></small>
+    <span class="snack">马迭尔冰棍</span><span class="snack">波特曼现打格瓦斯</span>
+    <span class="snack">秋林现打格瓦斯</span><span class="snack">烟囱面包冰淇淋</span>
+    <small>马迭尔冰棍在中央大街 89 号冷饮厅（08:00-21:00），<b>5 元/根</b>，游客常被收 15 元<br>
+    <b>波特曼现打格瓦斯</b>在西七道街 53 号 —— 小红书力荐"麦香浓郁不甜，甜度是小麦的甜不是糖的甜"<br>
+    秋林格瓦斯百年文化馆有鲜酿现打；万国洋行烟囱面包"彩虹塔"55 元 6 味</small></div></li>
+  <li><span class="tm">11:30<br>-13:00</span><div class="bd"><b>午餐 · 东北菜</b>
+    <small><b>老厨家</b>（锅包肉创始店，百年历史，第四代传人）—— 友谊路总店 318 号 10:30-21:00，或中央大街西七道街 55 号巴拉斯美食城三楼<br>
+    必点：锅包肉、炒肉拉皮、油炸冰棍、酥黄菜。⚠️ <b>排队很凶</b>（亚冬会期间旗舰店等位超 500 桌），<b>提前线上取号</b><br>
+    备选：老昌春饼（中央大街店）</small></div></li>
+  <li><span class="tm">13:00<br>-14:30</span><div class="bd"><b>回酒店休息</b><small>孩子午休蓄体力，对傍晚抗冻影响很大</small></div></li>
+  <li><span class="tm">14:30</span><div class="bd"><b>出发前准备</b><small>灌满保温杯、贴好暖宝宝（脚底 / 腰背 / <b>手机背面</b>）</small></div></li>
+  <li><span class="tm">15:00</span><div class="bd"><b>打车赴冰雪大世界</b><small>跨江约 25-30 分钟</small></div></li>
+  <li><span class="tm">15:30</span><div class="bd"><b>入园</b><small>松北区太阳岛西侧，第二十八届</small></div></li>
+  <li><span class="tm">15:40<br>-16:10</span><div class="bd"><b>摩天轮</b><small>极速通免预约，全程约 25 分钟。<b>15:50 日落</b>，正好看到冰雕从日落到亮灯</small></div></li>
+  <li><span class="tm">16:10<br>-16:50</span><div class="bd"><b>拍夜景冰雕 + 孩子排小滑梯</b><small>小滑梯排得快、比大滑梯滑得更快，可玩多遍</small></div></li>
+  <li><span class="tm">17:00</span><div class="bd"><b>演出</b><span class="tag ok">已预约 · 室内</span><small>可从容进场，不必提前占位</small></div></li>
+  <li><span class="tm">18:00<br>-19:20</span><div class="bd"><b>园内晚餐 / 逛灯光 / 再玩小滑梯</b><small>热水只有德克士旁边有。园内也能顺手吃到糖葫芦、烤红肠</small></div></li>
+  <li><span class="tm">19:30</span><div class="bd"><b>烟花秀</b></div></li>
+  <li><span class="tm">20:00</span><div class="bd"><b>离园</b><small>打车回酒店约 30 分钟</small></div></li>
+</ul>
+
+<div class="card">
+  <h4>索菲亚教堂</h4>
+  <p><span class="k">地址</span>道里区透笼街 88 号，索菲亚广场内</p>
+  <p><span class="k">时间</span>12 月起延长至 8:30-21:00（常规 8:30-17:00，周一闭馆）</p>
+  <p><span class="k">门票</span>广场免费；教堂内部约 15 元</p>
 </div>
 
-<!-- ==================== DAY 1 ==================== -->
-<div class="day-block">
-  <div class="day-title">
-    📅 Day 1 &nbsp; 7月9日（周四）— 迪士尼海洋 🌊
-    <span class="day-subtitle">从凯悦东京湾出发 · 返回凯悦东京湾</span>
-  </div>
-  <table>
-    <tr>
-      <td class="time-col">07:30</td>
-      <td class="content-col">🚕 出发前往 <strong>迪士尼海洋</strong></td>
-      <td class="detail-col">出租车约15-25min / 🚌 酒店接驳巴士约40min</td>
-    </tr>
-    <tr>
-      <td class="time-col">08:30</td>
-      <td class="content-col">🎫 入园</td>
-      <td class="detail-col">提前 Klook 购票 + DPA预约券</td>
-    </tr>
-    <tr>
-      <td class="time-col">上午</td>
-      <td class="content-col">🎢 冲热门项目</td>
-      <td class="detail-col">惊魂古塔 / 忿怒双神 / 地心探险，趁人少先刷</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">12:00</td>
-      <td class="content-col">🥡 <strong>午餐：猪排饭</strong></td>
-      <td class="detail-col">园区内各大街餐厅，节省时间</td>
-    </tr>
-    <tr>
-      <td class="time-col">下午</td>
-      <td class="content-col">🧜‍♀️ 继续游玩各区域</td>
-      <td class="detail-col">美人鱼礁湖 / 阿拉伯海岸 / 神秘沙漠 / 夺宝岛</td>
-    </tr>
-    <tr>
-      <td class="time-col">18:00</td>
-      <td class="content-col">🎆 花车巡游 / 占位等烟火</td>
-      <td class="detail-col">提前占好位置</td>
-    </tr>
-    <tr>
-      <td class="time-col">19:30</td>
-      <td class="content-col">🚶 出园，步行至「舞滨」站</td>
-      <td class="detail-col">约5min</td>
-    </tr>
-    <tr>
-      <td class="time-col">20:30</td>
-      <td class="content-col">🏨 抵达 <strong>凯悦东京湾</strong></td>
-      <td class="detail-col">🚌 酒店接驳巴士约40min</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">21:00</td>
-      <td class="content-col">🍢 <strong>夜宵：烧鸟「桥村」</strong></td>
-      <td class="detail-col">🚶 酒店附近步行10min，高评分烧鸟，暴走后的完美奖励</td>
-    </tr>
-  </table>
+<div class="warn">
+<b>为什么晚入园</b>：极速通本来就免预约、演出也已锁定，早入园只能多约几个项目，代价是在体感 -30°C 下多挨几小时冻。户外时间从 8.5 小时压到 4.5 小时。<br>
+<b>大滑梯孩子大概率玩不了</b>（多来源指向"满 15 周岁 + 身高 160 cm"），极速通那张冰滑梯权益对你们可能浪费——成人想玩也建议放弃，约到时段后仍需现场排队。<br>
+<b>19:30 烟花秀可以放弃</b>：若孩子体力或情绪撑不住，提前离园不丢人。
 </div>
 
-<!-- ==================== DAY 2 ==================== -->
-<div class="day-block">
-  <div class="day-title">
-    📅 Day 2 &nbsp; 7月10日（周五）— 高尾山 + 吉祥寺 🏃
-    <span class="day-subtitle">从凯悦东京湾出发 · 返回凯悦东京湾</span>
-  </div>
-  <table>
-    <tr>
-      <td class="time-col">08:00</td>
-      <td class="content-col">🚇 出发前往 <strong>高尾山</strong></td>
-      <td class="detail-col">酒店 → 新宿约40min → 京王线「高尾山口」约50min，640円<br>📍 合计约1.5-2小时</td>
-    </tr>
-    <tr>
-      <td class="time-col">10:00</td>
-      <td class="content-col">🌿 <strong>高尾山登山</strong></td>
-      <td class="detail-col">🚠 缆车上山600円（5min）→ 杉林登山道约30min到山顶<br>女儿走不动可乘缆车，7月注意防晒+驱蚊</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">12:10</td>
-      <td class="content-col">🍤 <strong>午餐：天妇罗盖饭「tah Takahashi」</strong></td>
-      <td class="detail-col">🚶 步行3min，山脚下排队名店，天妇罗现炸，配山景绝了</td>
-    </tr>
-    <tr>
-      <td class="time-col">13:30</td>
-      <td class="content-col">🚇 前往 <strong>吉祥寺</strong></td>
-      <td class="detail-col">京王线「高尾山口」→「吉祥寺」约30-45min，320円</td>
-    </tr>
-    <tr>
-      <td class="time-col">14:30</td>
-      <td class="content-col">🖊️ <strong>吉祥寺商圈逛文具杂货</strong></td>
-      <td class="detail-col">🚶 东急Hands（车站东口4层文体专区）+ 口琴横丁杂货</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">15:40</td>
-      <td class="content-col">🧇 <strong>下午茶：可丽饼 / 芭菲</strong></td>
-      <td class="detail-col">🚶 口琴横丁步行约3min，边走边吃，女儿会喜欢</td>
-    </tr>
-    <tr>
-      <td class="time-col">16:30</td>
-      <td class="content-col">🚣 <strong>井之头公园</strong></td>
-      <td class="detail-col">🚶 步行约8min，天鹅船2500円/小时，家庭同乐</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">18:00</td>
-      <td class="content-col">🥘 <strong>晚餐：汤咖喱「Rojiura Curry Samurai」</strong></td>
-      <td class="detail-col">🚶 步行约5min，当地人排队名店，浓郁够劲</td>
-    </tr>
-    <tr>
-      <td class="time-col">19:30</td>
-      <td class="content-col">🏨 返回 <strong>凯悦东京湾</strong></td>
-      <td class="detail-col">🚇 JR中央线吉祥寺→新宿约20min → 换乘回bay约30min<br>📍 合计约60-80min</td>
-    </tr>
-  </table>
+<h2>必吃小吃速查</h2>
+
+<table>
+  <tr><th>小吃</th><th>位置 / 说明</th></tr>
+  <tr><td class="t">烤冷面</td><td><b>中央大街 222 号百盛购物中心 F1</b>（09:30-21:00）——离酒店步行几分钟，最顺路<br>王哥烤冷面：安道街 100 号（地铁 3 号口步行 270 m），15:00-24:00，评分 4.7，人均 11 元<br>良鑫杂粮煎饼果子烤冷面：大安街副 98 号，07:15-22:00</td></tr>
+  <tr><td class="t">格瓦斯</td><td><b>波特曼现打</b>（西七道街 53 号）—— 小红书力荐，麦香浓不甜<br>秋林格瓦斯百年文化馆（中央大街）鲜酿现打<br>道里菜市场现酿（早市顺带）</td></tr>
+  <tr><td class="t">马迭尔冰棍</td><td>中央大街 89 号马迭尔冷饮厅，08:00-21:00。<b>5 元/根</b>，游客常被收 15 元</td></tr>
+  <tr><td class="t">冰糖葫芦</td><td>道里菜市场，山楂 5 元，水果贵些</td></tr>
+  <tr><td class="t">南瓜饼</td><td>道里菜市场，<b>要排队</b>，刚出锅最好吃</td></tr>
+  <tr><td class="t">锅包肉</td><td><b>老厨家</b>（创始店）—— 1/1 午餐吃。注意哈尔滨锅包肉<b>不加番茄酱</b>，是糖醋烹汁</td></tr>
+  <tr><td class="t">红肠 / 大列巴</td><td>秋林里道斯、商委红肠（道里菜市场有售）；买真空装带走</td></tr>
+  <tr><td class="t">烟囱面包冰淇淋</td><td>万国洋行（中央大街），"彩虹塔"55 元 6 味</td></tr>
+  <tr><td class="t">早市小吃</td><td>道里菜市场：油炸糕、羊杂汤、玉米豆浆、粘豆包、冻梨汁、脆皮无水蛋糕、老式光头圈</td></tr>
+  <tr><td class="t">防洪纪念塔夜市</td><td>酒店旁，中央大街附近最出名的夜市，晚间觅食方便</td></tr>
+</table>
+
+<div class="warn"><b>老俄侨俄式私房菜</b>（端街 4 号，11:00-21:00，人均 95）这次没排进行程——它是这批俄餐里最值得专门跑的一家（百年俄式老建筑、俄侨后裔娜塔莎阿姨主理、三代家传菜、融合家庭咖啡馆 + 端街博物馆 + 古旧书屋），但连着两顿俄餐没必要。<b>如果 1/1 下午孩子状态好、或 1/2 上午有空，可以临时加进去</b>；隔壁连着同老板的<b>宽小馆</b>（哈尔滨本地菜，锅包肉口碑很好）。</div>
+
+<h2>Day 3 · 1/2 周六<span>返程日</span></h2>
+
+<div class="warn"><b>白天方案待定</b>——需和孩子妈妈确认。三个可选组合如下。</div>
+
+<div class="opt rec"><b>组合一 · 极地公园 + 轻松收尾（推荐）</b><br>
+09:00 打车赴极地公园 → 09:30-13:00 极地馆 + 海洋馆（白鲸秀/海豚秀）→ <b>13:30 极地广场免费企鹅巡游（50 只）</b> → 14:00 打车回中央大街 → 14:30-16:30 午餐 + 买红肠/大列巴/秋林食品 → 16:30-18:30 咖啡馆歇脚 → 19:00 取行李<br>
+<span style="color:#6d6d6d">理由：1/2 是三天里最冷的一天，这个组合把户外暴露压到最少，企鹅巡游对 7 岁孩子吸引力高，且看完时间充裕不赶车。</span></div>
+
+<div class="opt"><b>组合二 · 老城漫步 + 索菲亚夜间光影秀</b><br>
+09:30-12:00 索菲亚教堂内部 + 广场 → 12:00-13:30 中央大街午餐 → 13:30-16:00 慢逛 + 马迭尔冰棍 + 买特产 → 16:00-17:30 咖啡馆歇脚 → <b>18:00-19:00 "月升索菲亚"光影秀</b> → 19:00 取行李<br>
+<span style="color:#6d6d6d">节奏最松，但 18:00 的户外演出在体感 -32°C 下对 7 岁孩子是硬考验，可改为白天逛、傍晚室内。</span></div>
+
+<div class="opt"><b>组合三 · 极简收尾</b><br>
+睡到自然醒 + 酒店早餐 → 10:00-13:00 索菲亚教堂 + 中央大街 → 13:00-15:00 午餐 + 买特产 → 15:00-18:30 咖啡馆/商场室内 → 19:00 取行李<br>
+<span style="color:#6d6d6d">零风险方案。</span></div>
+
+<div class="card">
+  <h4>极地公园</h4>
+  <p><span class="k">营业</span>9:00-17:00（极地馆 16:30 停止入园，海洋馆 17:00）</p>
+  <p><span class="k">门票</span>海洋馆约 130 元 / 极地馆约 160 元；<b>7 岁孩子适用优待卡</b>（6 周岁以上、1.4 米以下）</p>
+  <p><span class="k">亮点</span>每日 13:30 免费企鹅巡游；白鲸秀、海豚秀；获评"2026 亚洲 100 亲子景点"</p>
 </div>
 
-<!-- ==================== DAY 3 ==================== -->
-<div class="day-block">
-  <div class="day-title">
-    📅 Day 3 &nbsp; 7月11日（周六）— 横滨一日游 🚢
-    <span class="day-subtitle">从凯悦东京湾出发 · 返回凯悦东京湾</span>
-  </div>
-  <table>
-    <tr>
-      <td class="time-col">08:30</td>
-      <td class="content-col">🚇 出发前往 <strong>横滨</strong></td>
-      <td class="detail-col">酒店 → 品川约30min → 东急东横线「品川」→「横滨」约30min，640円<br>📍 合计约60-75min</td>
-    </tr>
-    <tr>
-      <td class="time-col">10:00</td>
-      <td class="content-col">🌊 <strong>港未来 / 红砖仓库区域</strong></td>
-      <td class="detail-col">🚶 横滨站步行约15min，沿海滨步行道串联约1.5km</td>
-    </tr>
-    <tr>
-      <td class="time-col">11:00</td>
-      <td class="content-col">🎣 <strong>渔具店「钓鐘屋」</strong></td>
-      <td class="detail-col">🚶 红砖仓库步行约5min，日本知名渔具连锁，种类齐全</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">12:30</td>
-      <td class="content-col">🍱 <strong>午餐：鳗鱼饭「聘珍楼」</strong></td>
-      <td class="detail-col">🚇 关内/中华街方向约15-20min<br>横滨中华街入口，历史老店，和风鳗鱼料理</td>
-    </tr>
-    <tr>
-      <td class="time-col">13:40</td>
-      <td class="content-col">🚇 前往 <strong>横滨站西口商圈</strong></td>
-      <td class="detail-col">JR根岸线「关内」→「横滨」约7min / 🚶 步行约15-20min</td>
-    </tr>
-    <tr class="shopping-row">
-      <td class="time-col">14:10<br>-16:30</td>
-      <td class="content-col">🛍️ <strong>老婆专属购物时间</strong></td>
-      <td class="detail-col">📍 横滨站西口黄金购物三角，步行约5-10min可串联：<br>
-        · <strong>Donki 横滨站西口本店</strong>（药妆+日用+零食）<br>
-        · <strong>松本清 / Cocok</strong>（护肤品+药品）<br>
-        · <strong>Daiso / Seria</strong>（百元文具+杂物）<br>
-        · <strong>Tokyu Hands</strong>（文具+杂物）🖊️<br>
-        👨‍👩‍👧 老公带女儿可在商圈等候或附近散步</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">16:30</td>
-      <td class="content-col">🍰 <strong>下午茶：HARBS蛋糕</strong></td>
-      <td class="detail-col">🚶 横滨站/红砖仓库附近，招牌水果千层，治愈系甜点</td>
-    </tr>
-    <tr>
-      <td class="time-col">17:30</td>
-      <td class="content-col">🚶 步行前往晚餐地</td>
-      <td class="detail-col">横滨站西口步行约7min</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">18:00</td>
-      <td class="content-col">🥩 <strong>晚餐：寿喜烧「荒井屋」</strong></td>
-      <td class="detail-col">横滨站西口附近，百年老店，和牛入口即化</td>
-    </tr>
-    <tr>
-      <td class="time-col">19:30</td>
-      <td class="content-col">🏨 返回 <strong>凯悦东京湾</strong></td>
-      <td class="detail-col">🚇 东急东横线「横滨」→「品川」约30min → 换乘回bay约30min<br>📍 合计约60-75min</td>
-    </tr>
-  </table>
+<h3>返程</h3>
+<ul class="tl">
+  <li><span class="tm">19:00</span><div class="bd"><b>回酒店取行李</b><small>退房后先问酒店能否免费寄存；备选是红专街早市游客服务中心（免费）</small></div></li>
+  <li><span class="tm">19:20</span><div class="bd"><b>打车赴哈尔滨站</b><small>距中央大街约 4-5 公里，15-20 分钟</small></div></li>
+  <li><span class="tm">20:00</span><div class="bd"><b>抵达车站</b><small>预留 70 分钟以上</small></div></li>
+  <li><span class="tm">21:12</span><div class="bd"><b>Z16 发车</b><small>哈尔滨站始发 → 次日 07:29 北京</small></div></li>
+</ul>
+
+<h2>关键信息速查</h2>
+<table>
+  <tr><th>地点</th><th>地址 / 说明</th></tr>
+  <tr><td class="t">酒店</td><td>璞砚酒店　道里区中央大街 232-1 号（松花江畔 / 防洪纪念塔旁，距地铁友谊宫站约 500 m）</td></tr>
+  <tr><td class="t">阿克汉格</td><td>端街副 45 号　18545596688 / 13069891034</td></tr>
+  <tr><td class="t">老厨家</td><td>友谊路总店 318 号（10:30-21:00）／中央大街西七道街 55 号巴拉斯美食城三楼</td></tr>
+  <tr><td class="t">老俄侨</td><td>端街 4 号　11:00-21:00（备选）</td></tr>
+  <tr><td class="t">索菲亚教堂</td><td>透笼街 88 号　8:30-21:00</td></tr>
+  <tr><td class="t">道里菜市场</td><td>索菲亚教堂对面　8:00 开门，纯室内</td></tr>
+  <tr><td class="t">冰雪大世界</td><td>松北区太阳岛西侧　15:50 日落 / 19:30 烟花秀</td></tr>
+  <tr><td class="t">哈尔滨站</td><td>Z16 始发站，距中央大街约 4-5 公里</td></tr>
+</table>
+
+<h2>装备清单</h2>
+<h3>穿戴</h3>
+<ul class="chk">
+  <li>加绒雪地靴（鞋底防滑），备一双替换袜子</li>
+  <li>长款过膝羽绒服，防风面料；外裤防风防水</li>
+  <li><b>速干排汗内衣</b> + 抓绒/羽绒内胆 —— 别穿纯棉，出汗后易失温</li>
+  <li>护耳帽、面罩/围脖、防水滑雪手套、厚袜</li>
+</ul>
+<h3>随身</h3>
+<ul class="chk">
+  <li><b>暖宝宝</b>：贴脚底、腰背、<b>手机背面</b>（-25°C 手机极易自动关机，导航拍照都靠它）</li>
+  <li><b>保温杯</b>：园区"温暖屋"多但都没热水，只有德克士旁边有</li>
+  <li>润唇膏、护手霜、少量现金</li>
+  <li>孩子的有效身份证件（户口本或身份证）—— 乘高铁必需</li>
+</ul>
+
+<div class="foot">
+<b>行前必做</b>：① 出发前一天电话复核阿克汉格留位　② 核对 G123 到达时刻（19:25 或 19:29，以票面为准）　③ 确认 1/1 道里菜市场是否营业　④ 确认酒店房型是否含早　⑤ 1/2 白天方案与家人敲定　⑥ 老厨家午餐提前线上取号<br><br>
+本路书基于 2026-12-28 的调研，餐厅营业时间、景区开放状态均可能变动，<b>出发前请复核</b>。完整调研与信息来源见同目录《哈尔滨跨年攻略.md》。
 </div>
 
-<!-- ==================== DAY 4 ==================== -->
-<div class="day-block">
-  <div class="day-title">
-    📅 Day 4 &nbsp; 7月12日（周日）— 返程日
-    <span class="day-subtitle">从凯悦东京湾出发 · 前往机场</span>
-  </div>
-  <table>
-    <tr>
-      <td class="time-col">08:30</td>
-      <td class="content-col">🍳 酒店早餐 / 整理行李</td>
-      <td class="detail-col"></td>
-    </tr>
-    <tr>
-      <td class="time-col">09:30</td>
-      <td class="content-col">🚶 周边简单补货</td>
-      <td class="detail-col">便利店补给</td>
-    </tr>
-    <tr>
-      <td class="time-col">10:30</td>
-      <td class="content-col">🏨 退房，行李寄存</td>
-      <td class="detail-col">🚶 酒店前台 / ecbo cloak App</td>
-    </tr>
-    <tr class="food-row">
-      <td class="time-col">11:00</td>
-      <td class="content-col">🍜 <strong>午餐：拉面（一风堂 / 九州霸炼）</strong></td>
-      <td class="detail-col">🚶 酒店附近或品川站周边，完美收官</td>
-    </tr>
-    <tr>
-      <td class="time-col">12:00</td>
-      <td class="content-col">🚇 出发前往 <strong>机场</strong></td>
-      <td class="detail-col">视航班：品川→成田约60-90min（JR N'EX，3250円）<br>品川→羽田约30min（京急线，470円）</td>
-    </tr>
-    <tr>
-      <td class="time-col">下午</td>
-      <td class="content-col">✈️ <strong>全日空出发，返回上海</strong></td>
-      <td class="detail-col"></td>
-    </tr>
-  </table>
-</div>
-
-<!-- ==================== 美食总览 ==================== -->
-<div class="food-page">
-  <h2>🍽️ 美食打卡地图（最终版）</h2>
-  <table class="food-table">
-    <thead>
-      <tr>
-        <th>美食</th>
-        <th>时间</th>
-        <th>地点</th>
-        <th>餐次</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>🍣 回转寿司</td><td>Day 0</td><td>台场「海王」临海门店</td><td><span class="meal-tag">晚餐</span></td></tr>
-      <tr><td>🥡 猪排饭</td><td>Day 1</td><td>迪士尼海洋园区内</td><td><span class="meal-tag">午餐</span></td></tr>
-      <tr><td>🍢 烧鸟</td><td>Day 1</td><td>凯悦东京湾附近「桥村」</td><td><span class="meal-tag">夜宵</span></td></tr>
-      <tr><td>🍤 天妇罗盖饭</td><td>Day 2</td><td>高尾山脚下「tah Takahashi」</td><td><span class="meal-tag">午餐</span></td></tr>
-      <tr><td>🧇 可丽饼 / 芭菲</td><td>Day 2</td><td>吉祥寺口琴横丁</td><td><span class="meal-tag">下午茶</span></td></tr>
-      <tr><td>🥘 汤咖喱</td><td>Day 2</td><td>吉祥寺「Rojiura Curry Samurai」</td><td><span class="meal-tag">晚餐</span></td></tr>
-      <tr><td>🍱 鳗鱼饭</td><td>Day 3</td><td>横滨中华街「聘珍楼」</td><td><span class="meal-tag">午餐</span></td></tr>
-      <tr><td>🍰 HARBS蛋糕</td><td>Day 3</td><td>横滨红砖仓库 / 站附近</td><td><span class="meal-tag">下午茶</span></td></tr>
-      <tr><td>🥩 寿喜烧</td><td>Day 3</td><td>横滨「荒井屋」</td><td><span class="meal-tag">晚餐</span></td></tr>
-      <tr><td>🍜 拉面</td><td>Day 4</td><td>酒店附近 / 品川</td><td><span class="meal-tag">午餐</span></td></tr>
-    </tbody>
-  </table>
-</div>
-
-<!-- ==================== 交通 & 购物总览 ==================== -->
-<div class="summary">
-  <h2>🗺️ 交通 & 购物总览</h2>
-  <div class="summary-grid">
-    <div class="summary-section">
-      <h3>🚇 各日往返交通</h3>
-      <ul>
-        <li>Day 0 台场：去程约40-50min，回程约40-50min</li>
-        <li>Day 1 迪士尼：去程约20-40min，回程约20-40min</li>
-        <li>Day 2 高尾山+吉祥寺：去程约90-120min，回程约60-80min</li>
-        <li>Day 3 横滨：去程约60-75min，回程约60-75min</li>
-        <li>Day 4 机场：视航班约30-90min</li>
-      </ul>
-    </div>
-    <div class="summary-section">
-      <h3>🛍️ 购物攻略</h3>
-      <ul>
-        <li><strong>文具杂货</strong> → Day 2 吉祥寺（东急Hands / 口琴横丁）</li>
-        <li><strong>药妆</strong> → Day 3 横滨站西口（Donki / 松本清 / Cocok）</li>
-        <li><strong>百元店</strong> → Day 3 横滨站西口（Daiso / Seria）</li>
-        <li><strong>渔具</strong> → Day 3 横滨红砖仓库（钓鐘屋）</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-<!-- ==================== 出行提醒 ==================== -->
-<div class="tips">
-  <h2>⚠️ 出行提醒</h2>
-  <ul>
-    <li><strong>迪士尼门票</strong>：出发前在 Klook 购买门票 + DPA预约券，逆时针游玩，07:30前到入口</li>
-    <li><strong>西瓜卡（Suica）</strong>：全程通用，建议 iPhone 绑定，充值至少备5000円</li>
-    <li><strong>7月防晒</strong>：遮阳伞 + 防晒霜 + 扇子 + 足够饮用水</li>
-    <li><strong>带娃装备</strong>：推车/背包、备用衣服（玩水弄湿）、小朋友常用药</li>
-    <li><strong>行李寄存</strong>：Day 4 退房后可使用 ecbo cloak App 或酒店前台寄存</li>
-    <li><strong>高尾山</strong>：女儿走不动可乘缆车（600円/单程），山药泥荞麦面也是高尾名物</li>
-    <li><strong>酒店接驳巴士</strong>：迪士尼和台场建议提前向凯悦东京湾预约</li>
-  </ul>
-</div>
-
+</section>
 </div>
 </body>
 </html>
